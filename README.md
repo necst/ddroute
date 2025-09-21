@@ -193,6 +193,23 @@ print(routed_circuit.draw())
 
 ## Contributors
 
-Annechini, Alessandro and Venere, Marco and Sciuto, Donatella and Santambrogio, Marco D.
+Contributors: Annechini, Alessandro and Venere, Marco and Sciuto, Donatella and Santambrogio, Marco D.
 
-This work will be presented and 62nd Design Automation Conference 2025 (DAC 2025), in San Francisco (USA), June 22-25 2025.
+This work has been presented at the 62nd Design Automation Conference 2025 (DAC 2025), in San Francisco (USA), June 22-25 2025.
+
+
+If you find this repository useful, please use the following citation(s):
+
+```
+@INPROCEEDINGS{11133018,
+  author={Annechini, Alessandro and Venere, Marco and Sciuto, Donatella and Santambrogio, Marco D.},
+  booktitle={2025 62nd ACM/IEEE Design Automation Conference (DAC)}, 
+  title={DDRoute: a Novel Depth-Driven Approach to the Qubit Routing Problem}, 
+  year={2025},
+  volume={},
+  number={},
+  pages={1-7},
+  keywords={Design automation;Heuristic algorithms;Qubit;Routing;Minimization;Hardware;Coherence time;Noise measurement;Quantum circuit;Quantum Computing;Qubit Mapping;Qubit Routing;Quantum Circuit;Depth Minimization},
+  doi={10.1109/DAC63849.2025.11133018}}
+
+```
